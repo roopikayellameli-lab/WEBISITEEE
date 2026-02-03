@@ -6,27 +6,27 @@ export const getAsset = (path: string) => {
 
 const siteConfig = {
   personal: {
-    name: 'Put your name inside the quote',
-    title: 'Your Title | Your Role',
+    name: 'Roopika Yallamelli',
+    title: 'Economics with Data Science-Student',
     image: getAsset('images/profile.png'), // Customize or replace with your profile image
     description:
-      'Write a short bio here describing your background and focus. Keep it to 2–4 sentences.\n' +
+      'I am a commerce student at P.Obul Reddy Public School with a strong focus on Applied Mathematics and financial analysis. Beyond the numbers, I am a passionate dancer and performer, blending analytical discipline with creative expression. Having built a solid foundation through my commerce certifications, I am dedicated to bridging the gap between quantitative logic and real world business applications.\n' +
       '\n' +
-      'Mention your institution or company, areas of interest, and what you teach or build.\n' +
+      'I am pursuing undergrad currently at Christ University Banglore, and am looking forward to working in the IT sector in the future.\n' +
       '\n' +
       'Summarize your education or certifications briefly and highlight your practical work.\n' +
       '\n' +
       'Optional: Add notable books, workshops, or training you deliver.',
-    tagline: 'Add a concise personal tagline here.',
-    location: 'Your City, Country',
+    tagline: 'Navigating the intersection of commerce, calculus, and choreography.',
+    location: 'Hyderabad, India',
   },
 
   seo: {
-    title: 'Your Name – Your Title',
+    title: 'Roopika Yallamelli- Data Science student',
     description: "Portfolio website showcasing your education, research, projects, and experience.",
   },
 
-  animatedText: ['Your Role', 'Your Focus', 'Your Interest', 'Builder'],
+  animatedText: ['Student', 'Economics', 'Data sciences', 'Builder'],
 
   navigation: [
     { name: 'Home', url: '/' },
@@ -51,18 +51,18 @@ const siteConfig = {
 
   education: [
     {
-      institution: 'Your Institution',
-      degree: 'Your Degree',
-      year: 'YYYY–YYYY',
+      institution: 'Christ University, Bnaglore',
+      degree: 'BSc Economics With Data Science',
+      year: '2025-2029',
       image: getAsset('images/education/placeholder.png'),
-      description: ['Brief description of your focus or thesis'],
+      description: ['My focus is on econometric modeling and predictive analytics, using data science to decode market trends and drive strategic decisions. I bridge the gap between economic theory and technical execution through statistical programming and data-driven problem solving.'],
     },
     {
-      institution: 'Another Institution',
-      degree: 'Another Degree or Certificate',
-      year: 'YYYY–YYYY',
+      institution: 'P.Obul Reddy Public School',
+      degree: 'Commerce with Applied Maths',
+      year: '2023-2025',
       image: getAsset('images/education/placeholder.png'),
-      description: ['Key topics or skills learned'],
+      description: ['Learnt to integrate social sciences with quantitative analysis and financial literacy.'],
     },
   ],
 
@@ -88,18 +88,18 @@ const siteConfig = {
   // ✅ Experience section updated
   experience: [
     {
-      title: 'Your Role',
+      title: 'Back-End Specialist',
       cardImage: getAsset('images/experience/placeholder.png'),
-      place: 'Your Organization',
-      time: '(MMM YYYY – Present)',
-      desp: ['Brief responsibility 1', 'Brief responsibility 2'],
+      place: 'FLEKT by Kirix',
+      time: '(Jan 2026-Present)',
+      desp: ['I am responsible for designing and maintaining organized data systems to ensure information is secure, accurate, and easily accessible for analysis. My work focuses on optimizing data structures to support efficient business operations and informed decision-making.'],
     },
     {
-      title: 'Previous Role',
+      title: 'Data Entry',
       cardImage: getAsset('images/experience/placeholder.png'),
-      place: 'Previous Organization',
-      time: '(MMM YYYY – MMM YYYY)',
-      desp: ['Key contribution 1', 'Key contribution 2'],
+      place: 'Acer Engineeers pvt. ltd',
+      time: '(Aug 2025-Dec 2025)',
+      desp: ['I specialize in accurate data migration, ensuring all records are systematically organized and up-to-date. Using Excel, I streamline information workflows through efficient data cleaning, formatting, and essential spreadsheet maintenance'],
     },
   ],
 
@@ -148,7 +148,7 @@ const siteConfig = {
   ],
 
   contact: {
-    email: 'your.email@example.com',
+    email: 'roopika.yellameli@gmail.com',
     linkedin: 'https://www.linkedin.com/in/your-linkedin/',
     github: 'https://github.com/your-username',
     googleScholar: 'https://scholar.google.com/citations?user=YOURID',
